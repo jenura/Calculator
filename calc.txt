@@ -1,11 +1,11 @@
 def calculator():
     print("=== Калькулятор ===")
-    print("Операции: +, -, *, /, **, %")
+    print("Операции: +, -, *, /, //, **, %")
     
     while True:
         try:
             num1 = float(input("\nВведите первое число: "))
-            op = input("Введите операцию (+, -, *, /, **, %): ").strip()
+            op = input("Введите операцию (+, -, *, /, //, **, %): ").strip()
             num2 = float(input("Введите второе число: "))
         except ValueError:
             print("❌ Ошибка: введите корректное число!")
@@ -23,6 +23,11 @@ def calculator():
                     print("❌ Деление на ноль невозможно!")
                     continue
                 result = num1 / num2
+            elif op == "//":
+                if num2 == 0:
+                    print("❌ Деление на ноль невозможно!")
+                    continue
+                result = num1 // num2
             elif op == "**":
                 result = num1 ** num2
             elif op == "%":
