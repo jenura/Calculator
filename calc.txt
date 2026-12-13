@@ -47,4 +47,4 @@ def calculator():
 
 
 if __name__ == "__main__":
-    calculator()
+    calculator()Студентка Гаранина Алиса (ИС-23-2): добавлена операция вычитания
